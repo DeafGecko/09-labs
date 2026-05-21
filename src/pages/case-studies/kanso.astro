@@ -1,0 +1,70 @@
+---
+// src/components/ProjectCard.astro
+interface Props {
+      title: string;
+      tagline: string;
+      stack: string;
+      status: "LIVE" | "IN-DEV";
+      image: string;
+      // We'll pass the content directly into the component later
+}
+
+const { title, tagline, stack, status, image } = Astro.props;
+---
+
+<button
+      class="card"
+      onclick={`document.getElementById('${title}-modal').showModal()`}
+>
+      <div class="image-container">
+            <img src={image} alt={title} />
+      </div>
+      <div class="content">
+            <div class="card-header">
+                  <span>{status}</span>
+                  <span>{stack}</span>
+            </div>
+            <h3>{title}</h3>
+            <p>{tagline}</p>
+      </div>
+</button>
+
+<dialog id={`${title}-modal`} class="case-modal">
+      <form method="dialog">
+            <button class="close-btn">×</button>
+      </form>
+      <h2>{title}</h2>
+      <p>Engineering details and process for {title} go here...</p>
+</dialog>
+
+<style>
+      .card {
+            /* Keep your existing card styles */
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            background: none;
+            width: 100%;
+      }
+
+      /* Modal Styles */
+      .case-modal {
+            width: 90%;
+            max-width: 800px;
+            background: #121212;
+            color: #e0e0e0;
+            border: 1px solid var(--accent);
+            padding: 2rem;
+      }
+      .case-modal::backdrop {
+            background: rgba(0, 0, 0, 0.8);
+      }
+      .close-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            font-size: 2rem;
+            cursor: pointer;
+            float: right;
+      }
+</style>

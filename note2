@@ -1,0 +1,1201 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { LogoWide, LogoMark } from "../components/Logo.tsx";
+import ProjectCard from "../components/ProjectCard.astro";
+---
+
+<Layout>
+	<main class="container">
+		<header class="site-header">
+			<div class="brand-group">
+				<a href="#"><LogoWide /></a>
+				<div class="brand-text">
+					<span class="brand-sub"
+						>creative front-end engineering</span
+					>
+				</div>
+			</div>
+
+			<nav class="nav-matrix">
+				<a href="#works" class="nav-link">works</a>
+				<a href="#about" class="nav-link">about</a>
+				<a href="#stack" class="nav-link">stack</a>
+				<a href="#lab" class="nav-link">lab</a>
+				<a href="#contact" class="nav-link">contact</a>
+			</nav>
+		</header>
+
+		<hero class="hero-canvas">
+			<div class="hero-content">
+				<p class="hero-overhead-tag">
+					DWIGHT ROGERS | DEAFGECKO
+				</p>
+				<h1 class="main-head-title">
+					Frontend Developer &<br />Design Engineer
+				</h1>
+				<p class="hero-lead">
+					Building cinematic interfaces, motion systems, and
+					accessible frontend experiences.
+				</p>
+
+				<div class="hero-actions">
+					<a href="#works" class="btn-primary">View Works</a
+					>
+					<a href="#contact" class="btn-secondary"
+						>Contact Me</a
+					>
+				</div>
+			</div>
+
+			<div class="grotesk-watermark-frame" aria-hidden="true">
+				<div class="watermark-svg-mask">
+					<LogoMark />
+				</div>
+			</div>
+		</hero>
+
+		<portfolio id="works" class="section-block-grid">
+			<span class="section-index">01 // PORTFOLIO</span>
+			<p class="section-tag">Selected Works</p>
+			<h2 class="section-headline">
+				Interactive Frontend Systems.
+			</h2>
+			<p class="section-description">
+				A single-screen directory of engineered applications and
+				interface systems.
+			</p>
+
+			<div class="project-grid">
+				<ProjectCard
+					date="2024-06-15"
+					title="Kanso"
+					id="kanso-modal"
+					status="LIVE"
+					tagline="Distraction-Free Journaling"
+					stack="Astro, React, LocalStorage"
+					image="/images/kanso.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="VoltFund Console"
+					id="voltfund-modal"
+					status="LIVE"
+					tagline="Non-Profit Command Dashboard"
+					stack="Astro, TypeScript, Audit-Tracking"
+					image="/images/voltfund.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="Sift Visual"
+					id="sift-modal"
+					status="IN-DEV"
+					tagline="Technical Stock Screener Terminal"
+					stack="React, Webull API, RSI | Phase 1 Done"
+					image="/images/sift.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="VANTGE"
+					id="vantge-modal"
+					status="IN-DEV"
+					tagline="Professional Photo Sharing Platform"
+					stack="Branded Ecosystem, Camera App |"
+					image="/images/vantge.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="SHUTTR.09"
+					id="shuttr-modal"
+					status="IN-DEV"
+					tagline="Camera Application | Event integration"
+					stack="Business Strategy |"
+					image="/images/shuttr.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="OpenGone"
+					id="opengone-modal"
+					status="LIVE"
+					tagline="Privacy Tool | Rebranded"
+					stack="Local Control |"
+					image="/images/opengone.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="Formula 1 Driver Hub"
+					id="f1-modal"
+					status="IN-DEV"
+					tagline="Lando Norris Stats & News"
+					stack="Data Visualization, APIs |"
+					image="/images/f1.png"
+				/>
+				<ProjectCard
+					title="Star Wars Lore Guide"
+					id="starwars-modal"
+					status="IN-DEV"
+					tagline="Timeline & Character Summaries"
+					stack="Chronological Film Order, Narrative Flow"
+					image="/images/starwars.png"
+				/>
+				<ProjectCard
+					date="2024-06-15"
+					title="[PROJECT 9: UI SYSTEM]"
+					id="p9-modal"
+					status="IN-DEV"
+					tagline="A placeholder for future works"
+					stack="e.g., Neo-Brutalist Component Library |"
+					image="/images/placeholder.png"
+				/>
+			</div>
+		</portfolio>
+
+		<section class="section-block" id="about">
+			<div class="split-layout">
+				<div class="layout-left-">
+					<span class="section-index">02 // PROFILE</span>
+					<p class="section-tag">ABOUT</p>
+					<h2 class="screenshot-main-title">
+						Creative frontend engineering with a
+						cinematic approach.
+					</h2>
+					<div class="about-action-row">
+						<a href="#resume" class="btn-outline-pill"
+							>View Resume</a
+						>
+						<a
+							href="https://github.com"
+							target="_blank"
+							class="btn-outline-pill">GitHub</a
+						>
+					</div>
+				</div>
+				<div class="layout-right-content">
+					<p class="body-paragraph">
+						I'm Dwight Rogers, a frontend developer and
+						design engineer based in Nashville, TN. I'm
+						passionate about building immersive digital
+						products that connect visual storytelling
+						with engineering, focusing on cinematic
+						interfaces, interactive systems, and
+						creative technology. I am leveraging a
+						10-year background in graphic design to
+						build highly refined, modern frontend
+						systems.
+					</p>
+					<p class="body-paragraph">
+						My design foundations provide a strong eye
+						for composition, visual hierarchy,
+						minimalist branding, and interaction-focused
+						experiences.
+					</p>
+					<p class="body-paragraph">
+						Currently, my development stack centers on
+						Astro, React, Next.js, Tailwind CSS, motion
+						systems, and web accessibility—ensuring
+						every product balances high-performance
+						engineering with visual narrative.
+					</p>
+					<p class="body-paragraph">
+						Long term, I'm evolving toward full-stack
+						development while continuing to push the
+						boundaries of cinematic web UI and creative
+						technology layouts.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-block" id="stack">
+			<div class="stack-layout-wrapper">
+				<span class="section-index">03 // ARCHITECTURE</span>
+				<p class="section-tag">STACK</p>
+				<h2 class="screenshot-main-title">
+					Tools and systems behind the creative frontend
+					work.
+				</h2>
+				<p class="stack-subtitle-lead">
+					A focused stack built around frontend engineering,
+					motion systems, accessibility, and a growing path
+					toward full-stack development.
+				</p>
+
+				<div class="screenshot-deck-grid">
+					<div class="deck-card-container">
+						<div class="card-headline-group">
+							<div class="card-icon-frame">
+								<svg
+									width="18"
+									height="18"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									><path
+										d="M16 18L22 12L16 6M8 6L2 12L8 18"
+									></path></svg
+								>
+							</div>
+							<h3>Frontend</h3>
+							<span class="card-bg-number">01</span>
+						</div>
+						<div class="pill-matrix-flex">
+							<span class="tech-tag-pill"
+								>React</span
+							>
+							<span class="tech-tag-pill"
+								>Next.js</span
+							>
+							<span class="tech-tag-pill"
+								>Astro</span
+							>
+							<span class="tech-tag-pill"
+								>TypeScript</span
+							>
+							<span class="tech-tag-pill"
+								>JavaScript</span
+							>
+							<span class="tech-tag-pill"
+								>Tailwind CSS</span
+							>
+						</div>
+					</div>
+
+					<div class="deck-card-container">
+						<div class="card-headline-group">
+							<div class="card-icon-frame">
+								<svg
+									width="18"
+									height="18"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									><polygon
+										points="12 2 2 7 12 12 22 7 12 2"
+									></polygon><polyline
+										points="2 17 12 22 22 17"
+									></polyline><polyline
+										points="2 12 12 17 22 12"
+									></polyline></svg
+								>
+							</div>
+							<h3>Motion + UI</h3>
+							<span class="card-bg-number">02</span>
+						</div>
+						<div class="pill-matrix-flex">
+							<span class="tech-tag-pill"
+								>Framer Motion</span
+							>
+							<span class="tech-tag-pill"
+								>Interaction Systems</span
+							>
+							<span class="tech-tag-pill"
+								>Responsive Design</span
+							>
+							<span class="tech-tag-pill"
+								>Accessibility</span
+							>
+							<span class="tech-tag-pill"
+								>Design Systems</span
+							>
+						</div>
+					</div>
+
+					<div
+						class="deck-card-container highlighted-border-card"
+					>
+						<div class="card-headline-group">
+							<div class="card-icon-frame">
+								<svg
+									width="18"
+									height="18"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									><ellipse
+										cx="12"
+										cy="5"
+										rx="9"
+										ry="3"
+									></ellipse><path
+										d="M3 5V19A9 3 0 0 0 21 19V5"
+									></path></svg
+								>
+							</div>
+							<h3>Backend Journey</h3>
+							<span class="card-bg-number">03</span>
+						</div>
+						<div class="pill-matrix-flex">
+							<span class="tech-tag-pill"
+								>Supabase</span
+							>
+							<span class="tech-tag-pill"
+								>API Integration</span
+							>
+							<span class="tech-tag-pill"
+								>Authentication</span
+							>
+							<span class="tech-tag-pill"
+								>Backend Services</span
+							>
+							<span class="tech-tag-pill"
+								>Full-Stack Learning</span
+							>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-block" id="lab">
+			<div class="stack-layout-wrapper">
+				<span class="section-index">04 // LAB</span>
+				<p class="section-tag">LAB</p>
+				<h2 class="screenshot-main-title">
+					Experimental features & layout sandbox blueprints.
+				</h2>
+				<p class="stack-subtitle-lead">
+					An active workspace vault containing internal
+					sandbox packages, micro-benchmarks, and
+					algorithmic technical tests.
+				</p>
+				<div class="lab-terminal">
+					<span class="terminal-line"
+						>&gt; active_modules: 03 compiled
+						successfully</span
+					>
+					<span class="terminal-line"
+						>&gt; listening on local thread port 0909</span
+					>
+					<span class="terminal-line decimal-glowing"
+						>[99% STABLE SYSTEM COMPLIANCE]</span
+					>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-block" id="contact">
+			<div class="split-layout">
+				<div class="layout-left-wrapper">
+					<span class="section-index">05 // CONTACT</span>
+					<p class="section-tag">CONTACT</p>
+					<h2 class="screenshot-main-title">
+						Let's build modern frontend experiences
+						together.
+					</h2>
+					<p
+						class="body-paragraph"
+						style="margin-top: 1.5rem; max-width: 500px;"
+					>
+						I'm transitioning from a 10-year background
+						in graphic design into Front-End
+						Engineering, combining visual design, UI
+						systems, and modern web technologies to
+						create clean, interactive digital products.
+					</p>
+
+					<div class="contact-meta-group">
+						<p class="meta-headline">FOCUS</p>
+						<p class="meta-values">
+							React • Next.js • Astro • Tailwind •
+							Framer Motion
+						</p>
+
+						<p
+							class="meta-headline"
+							style="margin-top: 1.5rem;"
+						>
+							CURRENT GOAL
+						</p>
+						<p class="meta-values">
+							Building modern frontend systems and
+							interactive user experiences.
+						</p>
+					</div>
+				</div>
+				<div class="layout-right-content">
+					<div class="contact-terminal-box">
+						<form
+							class="terminal-form"
+							onsubmit="event.preventDefault();"
+						>
+							<div class="input-row">
+								<input
+									type="text"
+									placeholder="Your name"
+									class="terminal-input"
+								/>
+							</div>
+							<div class="input-row">
+								<input
+									type="email"
+									placeholder="Email"
+									class="terminal-input"
+								/>
+							</div>
+							<div class="input-row">
+								<textarea
+									placeholder="Tell me about your project, ideas, goals, or collaboration opportunity..."
+									class="terminal-textarea"
+									rows="6"></textarea>
+							</div>
+							<button
+								type="submit"
+								class="terminal-submit-btn"
+								>Send Message</button
+							>
+						</form>
+					</div>
+				</div>
+			</div>
+			<footer class="system-footer">
+				<span class="footer-left"
+					>© 2026 Created by Dwight Rogers — Built with
+					Astro.</span
+				>
+				<span class="footer-right"
+					>09 LABS • ENGINEERING ACCESSIBLE SYSTEMS</span
+				>
+			</footer>
+		</section>
+
+		<dialog id="kanso-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-live"
+					>[DECK_09 // CORE_ACTIVE]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% KANSO_SYSTEM_MANIFEST</h2>
+			<p class="modal-p">
+				A completely distraction-free workspace console. Built
+				to establish total client-side isolation, keeping
+				telemetry records localized strictly to the host browser
+				cache without triggering external network database
+				dependencies.
+			</p>
+		</dialog>
+
+		<dialog id="voltfund-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-live"
+					>[DECK_09 // CORE_ACTIVE]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% VOLTFUND_CONSOLE_LOGIC</h2>
+			<p class="modal-p">
+				Real-time updates, security logs, and multi-currency
+				calculation pipelines...
+			</p>
+		</dialog>
+
+		<dialog id="sift-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-dev"
+					>[DECK_09 // STAGING]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% SIFT_VISUAL_TERMINAL_SPECS</h2>
+			<p class="modal-p">
+				Integrating Webull hooks, parsing live chart states, and
+				mapping out user RSI trackers...
+			</p>
+		</dialog>
+
+		<dialog id="vantge-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-dev"
+					>[DECK_09 // STAGING]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% VANTGE_ARCHITECTURE</h2>
+			<p class="modal-p">
+				High-speed compression pipelines and custom asset
+				loading strategies...
+			</p>
+		</dialog>
+
+		<dialog id="shuttr-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-dev"
+					>[DECK_09 // STAGING]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% SHUTTR.09_CONTROLS</h2>
+			<p class="modal-p">
+				Hardware configuration interface layers and operational
+				mechanics...
+			</p>
+		</dialog>
+
+		<dialog id="opengone-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-live"
+					>[DECK_09 // CORE_ACTIVE]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% OPENGONE_SAFETY_OVERLAYS</h2>
+			<p class="modal-p">
+				Encrypted data stores and self-cleaning script arrays...
+			</p>
+		</dialog>
+
+		<dialog id="f1-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-dev"
+					>[DECK_09 // STAGING]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% F1_HUB_API_ROUTING</h2>
+			<p class="modal-p">
+				Filtering specialized telemetry feeds and rendering
+				timing sheets...
+			</p>
+		</dialog>
+
+		<dialog id="starwars-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-dev"
+					>[DECK_09 // STAGING]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% LORE_INDEX_PROCESSING</h2>
+			<p class="modal-p">
+				Structuring relational metadata tables for fast
+				hierarchical queries...
+			</p>
+		</dialog>
+
+		<dialog id="p9-modal" class="case-modal">
+			<div class="modal-header">
+				<span class="system-status text-dev"
+					>[DECK_09 // STAGING]</span
+				>
+				<form method="dialog">
+					<button class="close-btn">ESC ×</button>
+				</form>
+			</div>
+			<h2>% SYSTEM_ARCHITECTURE_BLUEPRINT</h2>
+			<p class="modal-p">
+				Future workspace component configurations and
+				micro-frontend layout schemas...
+			</p>
+		</dialog>
+	</main>
+
+	<style>
+		.container {
+			max-width: 1200px;
+			margin: 0 auto;
+			padding: 4.5rem 3rem 2.5rem 3rem;
+			box-sizing: border-box;
+		}
+
+		/* Global Fixed Sticky Header Track Row */
+		.site-header {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-end;
+			font-family: "Space Grotesk", monospace;
+			background: rgba(5, 5, 7, 0.65);
+			backdrop-filter: blur(12px);
+			-webkit-backdrop-filter: blur(12px);
+			border-bottom: 1px solid var(--border);
+			padding: 1.5rem 3rem 1rem 3rem;
+			box-sizing: border-box;
+			z-index: 100;
+		}
+		.brand-group {
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 0.25rem;
+		}
+		.LogoWide,
+		:global(.brand-group svg) {
+			width: 100px;
+			height: 30px;
+			display: block;
+			color: var(--accent);
+		}
+		.brand-text {
+			display: flex;
+			flex-direction: column;
+			line-height: 1;
+		}
+		.brand-sub {
+			color: #fff;
+			font-size: 0.65rem;
+			letter-spacing: 0.03em;
+			font-family: "Inter", sans-serif;
+		}
+
+		.nav-matrix {
+			display: flex;
+			gap: 2rem;
+			padding-bottom: 0.15rem;
+		}
+		.nav-link {
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.85rem;
+			color: #a3a3a3;
+			text-decoration: none;
+			letter-spacing: 0.05em;
+			transition: color 0.2s ease;
+		}
+		.nav-link:hover {
+			color: #ffbf00;
+		}
+
+		/* Cinematic Space Grotesk Canvas Engine */
+		.hero-canvas {
+			display: grid;
+			grid-template-columns: 1.2fr 0.8fr;
+			align-items: center;
+			min-height: 90vh;
+			position: relative;
+			margin-bottom: 6rem;
+			overflow: hidden;
+		}
+		.hero-content {
+			position: relative;
+			z-index: 5;
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+		}
+		.hero-overhead-tag {
+			color: #ffbf00;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.8rem;
+			letter-spacing: 0.15em;
+			margin: 0 0 1rem 0;
+		}
+
+		/* HERO TITLE: Utilizing Space Grotesk Font */
+		.main-head-title {
+			font-family: "Space Grotesk", monospace;
+			font-size: 64px;
+			font-weight: bolder;
+			color: #ffffff;
+			letter-spacing: -0.03em;
+			margin: 0 0 1.5rem 0;
+		}
+		.hero-lead {
+			font-family: "Inter", sans-serif;
+			font-size: clamp(1rem, 1.25vw, 1.2rem);
+			line-height: 1.5;
+			color: #a3a3a3;
+			max-width: 520px;
+			margin: 0 0 2.5rem 0;
+		}
+
+		/* Action Buttons Setup */
+		.hero-actions {
+			display: flex;
+			align-items: center;
+			gap: 1.25rem;
+			flex-wrap: wrap;
+		}
+		.btn-primary {
+			display: inline-block;
+			background: #ffbf00;
+			color: #050507;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.9rem;
+			padding: 0.85rem 1.75rem;
+			border-radius: 8px;
+			text-decoration: none;
+			transition: background-color 0.2s ease;
+		}
+		.btn-primary:hover {
+			background: #f7bf23;
+		}
+
+		.btn-secondary {
+			display: inline-block;
+			background: rgba(255, 255, 255, 0.03);
+			color: #ffffff;
+			border: 1px solid #ffbf00;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.9rem;
+			padding: 0.85rem 1.75rem;
+			border-radius: 8px;
+			text-decoration: none;
+			transition: all 0.2s ease;
+		}
+		.btn-secondary:hover {
+			border-color: #ffbf00;
+			background: #ffbf00;
+			color: #000000;
+		}
+
+		/* Isolated Background Watermark Framework */
+		.grotesk-watermark-frame {
+			position: absolute;
+			right: 14%;
+			top: 50%;
+			transform: translateY(-50%);
+			user-select: none;
+			pointer-events: none;
+			z-index: 1;
+			width: 650px;
+			height: 450px;
+			opacity: 0.04;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		.watermark-svg-mask :global(svg) {
+			width: 200%;
+			height: 200%;
+			fill: currentColor;
+			color: #ffffff;
+		}
+
+		/* SECTION CODES: Selected Works Frame */
+		.section-block-grid {
+			margin-bottom: 10rem;
+			scroll-margin-top: 40px;
+		}
+
+		.yellow-label-tag {
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.85rem;
+			color: #ffbf00;
+			letter-spacing: 0.15em;
+			text-transform: uppercase;
+			font-weight: 700;
+			margin: 0 0 1rem 0;
+		}
+
+		.screenshot-main-title {
+			font-family: "Space Grotesk", monospace;
+			font-size: clamp(1.8rem, 2.8vw, 2.6rem);
+			font-weight: 700;
+			line-height: 1.2;
+			color: #ffffff;
+			margin: 0;
+			letter-spacing: -0.02em;
+		}
+
+		.body-paragraph {
+			font-family: "Inter", sans-serif;
+			font-size: 1rem;
+			line-height: 1.6;
+			color: #a3a3a3;
+			margin: 0 0 1.5rem 0;
+		}
+		.body-paragraph:last-child {
+			margin-bottom: 0;
+		}
+
+		/* Pill Button Outlines */
+		.about-action-row {
+			display: flex;
+			gap: 1rem;
+			margin-top: 2.5rem;
+		}
+		.btn-outline-pill {
+			display: inline-block;
+			background: rgba(255, 255, 255, 0.03);
+			color: #ffffff;
+			border: 1px solid #ffbf00;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.9rem;
+			padding: 0.85rem 1.75rem;
+			border-radius: 8px;
+			text-decoration: none;
+			transition: all 0.2s ease;
+		}
+		.btn-outline-pill:hover {
+			border-color: #ffbf00;
+			background: #ffbf00;
+			color: #000000;
+		}
+
+		/* Stack Cards Architecture */
+		.stack-layout-wrapper {
+			display: flex;
+			flex-direction: column;
+		}
+		.stack-subtitle-lead {
+			font-family: "Inter", sans-serif;
+			font-size: 1.05rem;
+			line-height: 1.5;
+			color: #a3a3a3;
+			max-width: 750px;
+			margin: 1rem 0 3rem 0;
+		}
+
+		.screenshot-deck-grid {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 1.5rem;
+		}
+		.deck-card-container {
+			background: #0d0d11;
+			border: 1px solid #1c1c24;
+			border-radius: 16px;
+			padding: 2rem;
+			box-sizing: border-box;
+			position: relative;
+			overflow: hidden;
+		}
+		.highlighted-border-card {
+			border-color: rgba(
+				255,
+				191,
+				0,
+				0.35
+			); /* Updated yellow highlight tracking */
+			box-shadow: inset 0 0 15px rgba(255, 191, 0, 0.05);
+		}
+
+		.card-headline-group {
+			display: flex;
+			align-items: center;
+			gap: 0.85rem;
+			margin-bottom: 2rem;
+			position: relative;
+		}
+		.card-icon-frame {
+			background: rgba(
+				255,
+				191,
+				0,
+				0.1
+			); /* Soft yellow icon backing */
+			color: #ffbf00;
+			width: 36px;
+			height: 36px;
+			border-radius: 8px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		.deck-card-container h3 {
+			font-family: "Space Grotesk", monospace;
+			font-size: 1.25rem;
+			color: #ffffff;
+			margin: 0;
+			font-weight: 700;
+		}
+		.card-bg-number {
+			position: absolute;
+			right: 0;
+			font-family: "Space Grotesk", monospace;
+			font-size: 3rem;
+			font-weight: 900;
+			color: rgba(255, 255, 255, 0.015);
+			line-height: 1;
+			user-select: none;
+		}
+
+		.pill-matrix-flex {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.6rem;
+		}
+		.tech-tag-pill {
+			background: rgba(255, 191, 0, 0.06); /* Yellow text tokens */
+			border: 1px solid rgba(255, 191, 0, 0.15);
+			color: #ffbf00;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.75rem;
+			padding: 0.4rem 0.85rem;
+			border-radius: 20px;
+		}
+
+		/* Contact Meta Blocks */
+		.contact-meta-group {
+			margin-top: 3rem;
+		}
+		.meta-headline {
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.75rem;
+			color: #ffbf00;
+			letter-spacing: 0.1em;
+			font-weight: 700;
+			margin: 0 0 0.25rem 0;
+		}
+		.meta-values {
+			font-family: "Inter", sans-serif;
+			font-size: 0.95rem;
+			color: #ffffff;
+			margin: 0;
+		}
+
+		/* Contact Input Forms Terminal */
+		.contact-terminal-box {
+			background: #0d0d11;
+			border: 1px solid #1c1c24;
+			border-radius: 16px;
+			padding: 2.5rem;
+			box-sizing: border-box;
+		}
+		.terminal-form {
+			display: flex;
+			flex-direction: column;
+			gap: 1.25rem;
+		}
+		.terminal-input {
+			width: 100%;
+			background: #060608;
+			border: 1px solid #1c1c24;
+			border-radius: 8px;
+			padding: 1rem;
+			box-sizing: border-box;
+			color: #ffffff;
+			font-family: "Inter", sans-serif;
+			font-size: 0.95rem;
+			transition: border-color 0.2s ease;
+		}
+		.terminal-textarea {
+			width: 100%;
+			background: #060608;
+			border: 1px solid #1c1c24;
+			border-radius: 8px;
+			padding: 1rem;
+			box-sizing: border-box;
+			color: #ffffff;
+			font-family: "Inter", sans-serif;
+			font-size: 0.95rem;
+			resize: none;
+			transition: border-color 0.2s ease;
+		}
+		.terminal-input:focus,
+		.terminal-textarea:focus {
+			outline: none;
+			border-color: #ffbf00; /* Yellow focus tracking highlight */
+		}
+		.terminal-submit-btn {
+			width: 100%;
+			background: transparent;
+			border: 1px solid #ffbf00;
+			color: #ffffff;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.95rem;
+			padding: 1rem;
+			border-radius: 8px;
+			cursor: pointer;
+			transition: all 0.2s ease;
+		}
+		.terminal-submit-btn:hover {
+			background: #ffbf00;
+			color: #000000;
+		}
+
+		/* Global Shared Layout Core Blocks */
+		.section-block {
+			/*border-top: 1px solid #1a1a1a;*/
+			padding-top: 5rem;
+			margin-bottom: 6rem;
+			scroll-margin-top: 80px;
+			min-height: 90vh;
+		}
+		.section-index {
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.65rem;
+			color: #555;
+			letter-spacing: 0.1em;
+			margin-bottom: 0.5rem;
+		}
+		.section-tag {
+			font-family: "Inter", monospace;
+			font-size: 1rem;
+			padding-top: 0.02rem;
+			color: #ffbf00;
+			letter-spacing: 0.1em;
+			text-transform: uppercase;
+			font-weight: bold;
+		}
+		.section-headline {
+			font-family: "Space Grotesk", monospace;
+			font-weight: bolder;
+			font-size: 2.3rem;
+			color: #fff;
+			margin: 0 0 0.2rem 0;
+		}
+		.section-description {
+			font-family: "Inter", sans-serif;
+			font-size: 0.9rem;
+			line-height: 1.5;
+			color: #a3a3a3;
+			margin: 0 0 2.5rem 0;
+		}
+
+		.split-layout {
+			display: grid;
+			grid-template-columns: 1.1fr 0.9fr;
+			gap: 3.5rem;
+			align-items: flex-start;
+		}
+
+		.project-grid {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 1rem;
+			margin-bottom: 6rem;
+		}
+
+		.lab-terminal {
+			background: #09090b;
+			border: 1px solid #1a1a1a;
+			padding: 1.25rem;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.75rem;
+			color: #00ff66;
+			display: flex;
+			flex-direction: column;
+			gap: 0.35rem;
+			margin-top: 1rem;
+		}
+		.decimal-glowing {
+			color: #ffbf00;
+			margin-top: 0.5rem;
+			font-weight: bold;
+		}
+
+		/* Synchronized Flex Split Footer Block */
+		.system-footer {
+			margin-top: 6rem;
+			border-top: 1px solid #1a1a1a;
+			padding-top: 1.5rem;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.7rem;
+			color: #a3a3a3;
+			letter-spacing: 0.05em;
+		}
+		.footer-left {
+			text-align: left;
+		}
+		.footer-right {
+			text-align: right;
+			color: var(--accent);
+		}
+
+		.modal-header {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 1.5rem;
+			margin-top: 0.5rem;
+		}
+		.system-status {
+			font-family: "Space Grotesk", monospace;
+			font-size: 0.7rem;
+			font-weight: bold;
+		}
+		.text-live {
+			color: #00ff66;
+		}
+		.text-dev {
+			color: #ffbf00;
+		}
+		.case-modal h2 {
+			font-family: "Space Grotesk", monospace;
+			font-size: 1.4rem;
+			margin: 0 0 1rem 0;
+			color: #fff;
+		}
+		.modal-p {
+			font-family: "Inter", sans-serif;
+			font-size: 0.9rem;
+			line-height: 1.5;
+			color: #a3a3a3;
+		}
+
+		/* Fluid Responsive Layout Core */
+		@media (max-width: 1024px) {
+			.project-grid {
+				grid-template-columns: repeat(2, 1fr);
+			}
+			.split-layout {
+				grid-template-columns: 1fr;
+				gap: 2.5rem;
+			}
+			.screenshot-deck-grid {
+				grid-template-columns: 1fr;
+			}
+			.hero-canvas {
+				grid-template-columns: 1fr;
+				min-height: auto;
+				padding: 2rem 0;
+			}
+			.grotesk-watermark-frame {
+				right: 0;
+				opacity: 0.04;
+				width: 450px;
+				height: 300px;
+			}
+		}
+		@media (max-width: 768px) {
+			.system-footer {
+				flex-direction: column;
+				gap: 1rem;
+			}
+			.footer-left,
+			.footer-right {
+				text-align: center;
+			}
+		}
+		@media (max-width: 640px) {
+			.project-grid {
+				grid-template-columns: 1fr;
+			}
+			.site-header {
+				flex-direction: column;
+				align-items: flex-start;
+				gap: 1.5rem;
+			}
+			.nav-matrix {
+				width: 100%;
+				justify-content: space-between;
+			}
+			.container {
+				padding: 1.5rem;
+			}
+			.hero-actions {
+				width: 100%;
+				flex-direction: column;
+			}
+			.btn-primary,
+			.btn-secondary {
+				text-align: center;
+				width: 100%;
+			}
+		}
+	</style>
+</Layout>

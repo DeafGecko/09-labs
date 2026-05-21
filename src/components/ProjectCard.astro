@@ -1,0 +1,188 @@
+---
+interface Props {
+      date: string;
+      title: string;
+      tagline: string;
+      stack: string;
+      status: "LIVE" | "DEMO" | "IN-DEV" | "ARCHIVED";
+      image: string;
+      id: string;
+}
+
+const { date, title, tagline, stack, status, image, id } = Astro.props;
+---
+
+<button class="card" onclick={`document.getElementById('${id}').showModal()`}>
+      <div class="card-meta">
+            <span class="meta-right">{date}</span>
+      </div>
+
+      <div class="card-main">
+            <div class="text-block">
+                  <h3>{title}</h3>
+                  <p class="tagline">{tagline}</p>
+            </div>
+            <div class="thumbnail-frame">
+                  <img src={image} alt="" aria-hidden="true" />
+            </div>
+      </div>
+
+      <div class="card-footer">
+            <span class="stack-list">{stack}</span>
+            <span class={`status-tag ${status.toLowerCase()}`}>{status}</span>
+      </div>
+</button>
+
+<style>
+      .card {
+            border: 0.25px solid #303030;
+            border-radius: 8px;
+            background: #111111;
+            width: 100%;
+            height: 145px;
+            padding: 0.65rem 0.85rem;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            text-align: left;
+
+            /* Smooth state transitions */
+            transition:
+                  transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.2s ease,
+                  background-color 0.2s ease;
+      }
+
+      /* Tactile Hover Physics */
+      .card:hover {
+            border: 0.25px solid #ffbf00;
+            background-color: #141416;
+            transform: translateY(-2px); /* Subtle lift */
+            box-shadow: 0 8px 20px rgba(169, 127, 1, 0.3); /* Soft ambient gold under-glow */
+      }
+
+      /* Click Feedback Trigger */
+      .card:active {
+            transform: translateY(0); /* Snaps back down instantly on press */
+      }
+
+      .card-meta {
+            display: flex;
+            justify-content: space-between;
+            font-family: "Inter", monospace;
+            font-size: 0.6rem;
+            color: #ffbf00;
+            opacity: 0.6;
+            transition: opacity 0.2s ease;
+      }
+
+      /* Light up headers on card focus */
+      .card:hover .card-meta {
+            opacity: 1;
+      }
+
+      .card-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.75rem;
+            flex-grow: 1;
+            margin-top: 0.35rem;
+      }
+      .text-block {
+            flex-grow: 1;
+      }
+      h3 {
+            margin: 0;
+            color: #ffffff;
+            font-family: "Space Grotesk", sans-serif;
+            font-size: 1.4rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            transition: color 0.2s ease;
+      }
+
+      /* Subtle headline focus change */
+      .card:hover h3 {
+            color: #ffbf00;
+      }
+
+      .tagline {
+            margin: 0.15rem 0 0 0;
+            font-size: 0.8rem;
+            color: #a3a3a3;
+            line-height: 1.2;
+      }
+
+      /* Terminal Preview Frame */
+      .thumbnail-frame {
+            width: 100px;
+            height: 70px;
+            background: #1a1a1a;
+            border: 0.01px solid #262626;
+            border-radius: 4px
+            overflow: hidden;
+            flex-shrink: 0;
+            transition: border-color 0.2s ease;
+      }
+      /*.card:hover .thumbnail-frame {
+            border-color: #ffbf00;
+      }*/
+
+      img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.4;
+            transition:
+                  opacity 0.2s ease,
+                  transform 0.3s ease;
+      }
+
+      /* Wakes up the screenshot preview image on hover */
+      .card:hover img {
+            opacity: 0.8;
+            transform: scale(1.05); /* Gentle internal zoom */
+      }
+
+      .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #262626;
+            padding-top: 0.4rem;
+            font-family: "Space Grotesk", monospace;
+            font-size: 0.65rem;
+            transition: border-color 0.2s ease;
+      }
+      .card:hover .card-footer {
+            border-color: #383838;
+      }
+
+      .stack-list {
+            color: #a3a3a3;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 78%;
+      }
+
+      .status-tag {
+            font-weight: 700;
+      }
+      .demo {
+            color: #00ccff;
+      }
+      .live {
+            color: #00ff00;
+      }
+      .in-dev {
+            color: #ffbf00;
+      }
+      .archived {
+            color: #888888;
+            font-style: italic;
+      }
+</style>
